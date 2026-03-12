@@ -1,0 +1,314 @@
+/* --- CONTENEDOR GENERAL --- */
+.reviews-section {
+    margin-top: 3rem;
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* --- FORMULARIO DE NUEVA RESEÑA --- */
+.review-form {
+    background: var(--bg-light);
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    border: 1px solid #eee;
+}
+
+.review-form h3 { 
+    margin-bottom: 1rem; 
+    color: var(--primary-dark); 
+    font-size: 1.2rem;
+}
+
+/* Estilo para los Selects (Nueva y Edición) */
+.review-form select, .edit-box select {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: white;
+    color: #f1c40f; /* Estrellas doradas */
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.review-form textarea {
+    width: 100%;
+    height: 100px;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    resize: vertical;
+}
+
+.btn-submit {
+    background: var(--accent-deep);
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover { background: var(--accent-bright); }
+
+/* --- LISTA DE RESEÑAS --- */
+.review-item {
+    border-bottom: 1px solid #eee;
+    padding: 1.5rem 0;
+    transition: all 0.3s ease;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.8rem;
+}
+
+.review-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.review-stars { color: #f1c40f; font-size: 1.1rem; }
+
+/* --- BOTONES DE ACCIÓN (LÁPIZ Y BASURA) --- */
+.review-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-edit-sm, .btn-delete-sm {
+    background: white;
+    border: 1px solid #eee;
+    cursor: pointer;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    transition: 0.2s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.btn-edit-sm:hover { 
+    background: #e3f2fd; 
+    border-color: #2196f3;
+}
+
+.btn-delete-sm:hover { 
+    background: #ff4d4d; 
+    color: white; 
+    border-color: #ff4d4d;
+}
+
+/* --- CUADRO DE EDICIÓN (NUEVO) --- */
+.edit-box {
+    background: #fdfdfd;
+    border: 2px solid var(--accent-deep);
+    padding: 1.5rem;
+    border-radius: 12px;
+    margin: 10px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.edit-box textarea {
+    width: 100%;
+    min-height: 80px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.edit-actions-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.btn-save {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-cancel {
+    background: #95a5a6;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-save:hover { background: #219150; }
+.btn-cancel:hover { background: #7f8c8d; }
+
+/* --- MENSAJES EXTRA --- */
+.login-msg {
+    padding: 1.2rem;
+    background: #fff3cd;
+    color: #856404;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #ffeeba;
+    font-weight: 500;
+}
+
+.movie-detail-main {
+    display: flex;
+    gap: 3rem;
+    background: white;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-bottom: 3rem;
+    align-items: flex-start;
+}
+
+/* El póster */
+.movie-poster-large {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    object-fit: cover;
+    aspect-ratio: 2/3;
+}
+
+/* Contenedor de info */
+.movie-data-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.movie-detail-title {
+    font-size: 2.8rem;
+    color: var(--primary-dark);
+    margin: 0;
+}
+
+.movie-category-badge {
+    display: inline-block;
+    background: var(--accent-bright);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    width: fit-content;
+}
+
+/* Estadísticas (Rating y Año) */
+.movie-stats {
+    display: flex;
+    gap: 2rem;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1.5rem;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-value {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #f1c40f; /* Dorado */
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    color: #777;
+    text-transform: uppercase;
+}
+
+/* Descripción */
+.movie-description-box h3 {
+    margin-bottom: 0.5rem;
+    color: var(--primary-dark);
+}
+
+.movie-description-box p {
+    line-height: 1.6;
+    color: #444;
+    font-size: 1.1rem;
+}
+
+.movie-footer-info {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    color: #999;
+    border-top: 1px solid #f5f5f5;
+    padding-top: 1rem;
+}
+
+/* Responsive para celulares */
+@media (max-width: 768px) {
+    .movie-detail-main {
+        flex-direction: column;
+        padding: 1.5rem;
+        align-items: center;
+        text-align: center;
+    }
+    .movie-poster-large {
+        width: 200px;
+    }
+    .movie-stats {
+        justify-content: center;
+    }
+    .movie-footer-info {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+.header-with-fav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-fav {
+    background: #f0f0f0;
+    border: 1px solid #ddd;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-fav.active {
+    background: #ffebee;
+    color: #e91e63;
+    border-color: #f8bbd0;
+}
+
+.btn-fav:hover {
+    transform: scale(1.05);
+}

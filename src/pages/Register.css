@@ -1,0 +1,47 @@
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh; /* Para que no pegue al footer */
+}
+
+.auth-form {
+    background-color: var(--primary-dark);
+    padding: 2rem;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+    color: var(--white);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.auth-form h2 {
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: var(--accent-soft);
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 1rem;
+    border: 1px solid var(--accent-deep);
+    background: var(--bg-light);
+    border-radius: 4px;
+}
+
+.auth-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--accent-bright);
+    border: none;
+    color: var(--primary-dark);
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.auth-form button:hover {
+    background-color: var(--accent-soft);
+}

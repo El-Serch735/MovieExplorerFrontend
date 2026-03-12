@@ -1,0 +1,80 @@
+.perfil-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Card de Info Usuario */
+.user-info-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.user-avatar {
+    width: 100px;
+    height: 100px;
+    background: var(--accent-deep);
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.badge {
+    padding: 4px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    margin-left: 10px;
+    font-weight: bold;
+}
+.admin-badge { background: #ffd700; color: #000; }
+.user-badge { background: #e0e0e0; color: #666; }
+
+/* Panel Admin */
+.admin-panel {
+    background: #fdfdfd;
+    border: 2px dashed #ddd;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.admin-actions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.admin-btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #333;
+    transition: all 0.3s;
+}
+
+.admin-btn:hover {
+    border-color: var(--accent-deep);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.admin-btn .icon { font-size: 1.5rem; }
+.admin-btn .text { display: flex; flex-direction: column; }
+.admin-btn .text .title { font-weight: bold; }

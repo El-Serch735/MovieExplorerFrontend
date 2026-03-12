@@ -1,0 +1,44 @@
+/* Esto hace que el cursor sea la flecha normal en toda la web */
+html, body {
+    cursor: default;
+    user-select: none; /* Opcional: evita que el usuario pueda sombrear el texto del fondo */
+}
+
+/* Esto asegura que dentro de los inputs SÍ puedas escribir y ver el cursor */
+input, textarea {
+    cursor: text;
+    user-select: text;
+}
+:root {
+  /* Tu paleta de colores */
+  --primary-dark: #0F2D3C;
+  --bg-light: #C8D2D7;
+  --accent-deep: #005546;
+  --accent-bright: #1EBE91;
+  --accent-soft: #69D7B9;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--primary-dark);
+}
+
+/* Contenedor responsivo estándar */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

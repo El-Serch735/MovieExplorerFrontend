@@ -1,0 +1,78 @@
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* --- ESTILO FINAL DEL FOOTER --- */
+
+.footer-final {
+    /* Forzar que ocupe todo el ancho de la pantalla */
+    width: 100vw !important;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    
+    /* Colores y Espaciado */
+    background-color: #1a252f !important; /* Azul Oscuro */
+    margin-top: 100px;
+    padding-bottom: 50px;
+    display: block !important;
+    overflow: hidden;
+}
+
+/* La franja de color (Verde) */
+.franja-color {
+    width: 100% !important;
+    height: 12px !important;
+    background-color: #2ecc71 !important; /* Verde Esmeralda */
+    margin-bottom: 30px;
+    display: block !important;
+}
+
+.footer-body {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-logo-text {
+    color: #ffffff !important; /* Blanco Puro */
+    margin: 0;
+    font-size: 1.8rem;
+    font-family: sans-serif;
+}
+
+.footer-logo-text .verde {
+    color: #2ecc71 !important; /* Verde para Explorer */
+}
+
+.footer-info p {
+    color: #bdc3c7 !important; /* Gris claro */
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
+
+.footer-copyright {
+    color: #7f8c8d !important; /* Gris oscuro */
+    font-size: 0.8rem;
+    border-top: 1px solid #34495e;
+    padding-top: 20px;
+    margin-top: 10px;
+    width: 100%;
+}
